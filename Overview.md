@@ -1,7 +1,7 @@
 # Project Overview
 ## Introduction
 The Maven Web Project is a web-based Enterprise Resource Planning [ERP] application, used to serve two purposes:
-1. Simplify enterprise planning processes with intuitive UI
+1. Simplify enterprise planning processes with intuitive user interface
 2. Equip users with powerful forecasting, analytical, and reporting tools
 
 ## Project Tools
