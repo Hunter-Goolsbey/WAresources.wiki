@@ -1,7 +1,7 @@
 # Project Overview
-The Maven Web Project was designed initially to apply a variety of industry-relavent tools, thoughtfully crafted application to serve two purposes:
-* Apply and exhibit competencies at all SDLC stages
-* Deploy a highly accessible and useful application
+The Maven Web Project is a web-based CRM application, used to serve two purposes:
+1. Manage, Analyze, and configure inventory and client data
+2. Supply users with a powerful RestAPI for data export, analysis, and adhoc reporting
 
 ## Project Tools
 Here we used the following technologies to build the Maven Web Project:
